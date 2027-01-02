@@ -2,7 +2,7 @@
 
 [Website](https://raqiban.com/studio) · [YouTube](https://www.youtube.com/@raqibanstudio) · [Facebook](https://www.facebook.com/raqibanstudio) · [Instagram](https://www.instagram.com/raqibanstudio) · [WhatsApp](https://whatsapp.com/channel/0029VbEWaeJLtOjKF56wAI3z)
 
-**[Download for Windows · 1.9.6 x64](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.6/Raqiban-Studio-1.9.6-x64.msi)** · [বাংলা গাইড](#বাংলা-গাইড) · [Terms](#terms-of-use)
+**[Download for Windows · 1.9.7 x64](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.7/Raqiban-Studio-1.9.7-x64.msi)** · [বাংলা গাইড](#বাংলা-গাইড) · [Terms](#terms-of-use)
 
 | Platform | Availability |
 | --- | --- |
@@ -21,7 +21,7 @@ Use Codex, Claude Desktop, Claude Code or Antigravity to work in your open Adobe
 
 ## Install and try it
 
-1. Save your work. Download the MSI above. Windows may show an unknown publisher because the installer has no trusted Authenticode signature. Compare its SHA-256 with the [release notes](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.6) before opening it. Do not run a file with a different hash.
+1. Save your work. Download the MSI above. Windows may show an unknown publisher because the installer has no trusted Authenticode signature. Compare its SHA-256 with the [release notes](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.7) before opening it. Do not run a file with a different hash.
 2. Open Studio, review the terms and go to **Products**. Install or update the Bridge for each app you use. Updating Studio alone does not replace an older Bridge. Leave Studio open until each Bridge shows the last day of its free beta.
 3. Restart the Adobe app and your AI client. Use a copy of a saved document. Open **Window → Extensions → Raqiban … Bridge**. In Photoshop use **Extensions (legacy)** with a document open. Start the panel if needed.
 4. Leave **Work automatically** off to review every edit. Turning it on also permits scripts unless you enable **Always ask before AI scripts** in Settings. Scripts can access your files. In your AI client, try *Read my open document through Raqiban and tell me its name. Don't edit it.*
@@ -31,9 +31,9 @@ The Bridges are in beta. Their free period starts at release, not at installatio
 
 ## বাংলা গাইড
 
-**[Windows ইনস্টলার ডাউনলোড করুন](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.6/Raqiban-Studio-1.9.6-x64.msi)**
+**[Windows ইনস্টলার ডাউনলোড করুন](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.7/Raqiban-Studio-1.9.7-x64.msi)**
 
-১. কাজ সেভ করে রাখুন। Windows-এ প্রকাশকের নাম অজানা দেখাতে পারে। ইনস্টলারের SHA-256 [রিলিজ নোটের](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.6) সঙ্গে না মিললে ফাইলটি চালাবেন না।
+১. কাজ সেভ করে রাখুন। Windows-এ প্রকাশকের নাম অজানা দেখাতে পারে। ইনস্টলারের SHA-256 [রিলিজ নোটের](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.7) সঙ্গে না মিললে ফাইলটি চালাবেন না।
 
 ২. Studio-তে শর্তগুলো পড়ুন। **Products** থেকে প্রয়োজনীয় প্রতিটি Bridge ইনস্টল বা আপডেট করুন। শুধু Studio আপডেট করলে পুরোনো Bridge বদলায় না। ইন্টারনেট চালু রেখে **Products** পেজে প্রতিটি Bridge-এর ফ্রি বেটার শেষ তারিখ আসা পর্যন্ত অপেক্ষা করুন। কী লিখতে হবে না।
 
@@ -49,7 +49,7 @@ Please omit private files, passwords, keys and personal information from public 
 
 # Terms of use
 
-Last updated: 2 January 2027 · Version 6
+Last updated: 2 January 2027 · Version 7
 
 These terms cover Raqiban Studio, every Raqiban bridge (now for After Effects, Premiere Pro, InDesign, Illustrator and Photoshop), and the other products, features and updates that Raqiban releases later ("the software"). By installing or using the software, you accept them. You do not need to accept them again for each product.
 
@@ -121,7 +121,7 @@ We update these terms regularly. The terms of your version are in Raqiban Studio
 If you do not agree with the terms, now or after a change, you can stop using the software and uninstall it at any time.
 
 **What changed**
-- Version 6, 2 January 2027. The five Windows Bridges are in beta and free until 31 January 2027. Only the Bridges are in beta, not Raqiban Studio or your account. Studio checks your access online by itself, and no license key is needed. The same check counts devices, without your name or email unless you choose to sign in. An account is optional. Once accounts open, one shows your computers and products, lets you report a problem with a screenshot and write a review, and sends news by email only if you ask. Work automatically covers edits and scripts. You can still require approval for every AI script in Settings. Please read Our values for the rules on permitted use.
+- Version 7, 2 January 2027. Sign-in is now available and optional. The five Windows Bridges are in beta and free until 31 January 2027. Only the Bridges are in beta, not Raqiban Studio or your account. Studio checks your access online by itself, and no license key is needed. The same check counts devices, without your name or email unless you choose to sign in. Sign in to see your computers and products, report a problem with a screenshot or write a review. We send news by email only if you ask. Work automatically covers edits and scripts. You can still require approval for every AI script in Settings. Please read Our values for the rules on permitted use.
 - Version 2, 29 December 2026: covers every Raqiban product, including InDesign Bridge and later ones. Lists the access and technical information that products may use. Later changes are shown in a notice.
 - Version 1, 29 December 2026: AI bug reports and monthly device counting on Windows.
 
@@ -129,7 +129,7 @@ If you do not agree with the terms, now or after a change, you can stop using th
 
 # ব্যবহারের শর্ত
 
-সর্বশেষ হালনাগাদ: ২ জানুয়ারি ২০২৭ · সংস্করণ ৬
+সর্বশেষ হালনাগাদ: ২ জানুয়ারি ২০২৭ · সংস্করণ ৭
 
 এই শর্ত Raqiban Studio, Raqiban-এর সব ব্রিজ (এখন After Effects, Premiere Pro, InDesign, Illustrator ও Photoshop-এর জন্য) এবং Raqiban পরে যেসব প্রোডাক্ট, ফিচার ও আপডেট আনবে, সবকিছুর জন্য (নিচে "সফটওয়্যার")। ইনস্টল বা ব্যবহার করলে আপনি শর্তগুলো মেনে নিচ্ছেন। প্রতিটি প্রোডাক্টের জন্য আলাদা করে আবার মানতে হবে না। দুই ভাষায় অমিল হলে ইংরেজি অংশ প্রযোজ্য হবে।
 
@@ -201,6 +201,6 @@ Adobe ও AI অ্যাপের নিজস্ব শর্ত, অ্যা
 এখন বা পরিবর্তনের পর শর্তে রাজি না হলে যেকোনো সময় ব্যবহার বন্ধ করে আনইনস্টল করতে পারেন।
 
 **কী বদলেছে**
-- সংস্করণ ৬, ২ জানুয়ারি ২০২৭। Windows-এর পাঁচটি ব্রিজ এখন বেটা এবং ৩১ জানুয়ারি ২০২৭ পর্যন্ত ফ্রি। শুধু ব্রিজগুলোই বেটা, Raqiban Studio বা আপনার অ্যাকাউন্ট নয়। Studio নিজেই অনলাইনে অনুমতি যাচাই করে, কোনো লাইসেন্স কী লাগে না। একই যাচাইয়ে ডিভাইসও গোনা হয়, তবে আপনি নিজে সাইন ইন না করলে নাম বা ইমেইল ছাড়া। অ্যাকাউন্ট ঐচ্ছিক। চালু হলে সেখানে আপনার কম্পিউটার ও প্রোডাক্ট দেখা যাবে, স্ক্রিনশটসহ সমস্যা জানানো ও রিভিউ দেওয়া যাবে, আর আপনি চাইলে তবেই ইমেইলে খবর যাবে। Work automatically চালু করলে এডিট ও স্ক্রিপ্ট দুটোই চলবে। Settings থেকে প্রতিটি AI স্ক্রিপ্টের জন্য আলাদা অনুমতি চাইতে পারেন। ব্যবহারের বিধি জানতে আমাদের মূল্যবোধ অংশটি পড়ুন।
+- সংস্করণ ৭, ২ জানুয়ারি ২০২৭। এখন সাইন ইন করতে পারেন। সাইন ইন করা ঐচ্ছিক। Windows-এর পাঁচটি ব্রিজ এখন বেটা এবং ৩১ জানুয়ারি ২০২৭ পর্যন্ত ফ্রি। শুধু ব্রিজগুলোই বেটা, Raqiban Studio বা আপনার অ্যাকাউন্ট নয়। Studio নিজেই অনলাইনে অনুমতি যাচাই করে, কোনো লাইসেন্স কী লাগে না। একই যাচাইয়ে ডিভাইসও গোনা হয়, তবে আপনি নিজে সাইন ইন না করলে নাম বা ইমেইল ছাড়া। সাইন ইন করলে আপনার কম্পিউটার ও প্রোডাক্ট দেখতে, স্ক্রিনশটসহ সমস্যা জানাতে ও রিভিউ লিখতে পারবেন। আপনি চাইলে তবেই ইমেইলে খবর পাঠাব। Work automatically চালু করলে এডিট ও স্ক্রিপ্ট দুটোই চলবে। Settings থেকে প্রতিটি AI স্ক্রিপ্টের জন্য আলাদা অনুমতি চাইতে পারেন। ব্যবহারের বিধি জানতে আমাদের মূল্যবোধ অংশটি পড়ুন।
 - সংস্করণ ২, ২৯ ডিসেম্বর ২০২৬: InDesign Bridge ও পরের প্রোডাক্টসহ Raqiban-এর সব প্রোডাক্ট এর মধ্যে এসেছে। প্রোডাক্ট কোন অ্যাক্সেস ও কারিগরি তথ্য ব্যবহার করতে পারে তা লেখা হয়েছে। পরের পরিবর্তন নোটিশে জানানো হবে।
 - সংস্করণ ১, ২৯ ডিসেম্বর ২০২৬: Windows-এ AI বাগ রিপোর্ট ও মাসিক ডিভাইস গণনা।
