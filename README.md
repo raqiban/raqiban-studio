@@ -2,7 +2,7 @@
 
 [Website](https://raqiban.com/studio) · [YouTube](https://www.youtube.com/@raqibanstudio) · [Facebook](https://www.facebook.com/raqibanstudio) · [Instagram](https://www.instagram.com/raqibanstudio) · [WhatsApp](https://whatsapp.com/channel/0029VbEWaeJLtOjKF56wAI3z)
 
-**[Download for Windows · 1.9.7 x64](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.7/Raqiban-Studio-1.9.7-x64.msi)** · [বাংলা গাইড](#বাংলা-গাইড) · [Terms](#terms-of-use)
+**[Download for Windows · 1.9.8 x64](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.8/Raqiban-Studio-1.9.8-x64.msi)** · [বাংলা গাইড](#বাংলা-গাইড) · [Terms](#terms-of-use)
 
 | Platform | Availability |
 | --- | --- |
@@ -21,7 +21,7 @@ Use Codex, Claude Desktop, Claude Code or Antigravity to work in your open Adobe
 
 ## Install and try it
 
-1. Save your work. Download the MSI above. Windows may show an unknown publisher because the installer has no trusted Authenticode signature. Compare its SHA-256 with the [release notes](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.7) before opening it. Do not run a file with a different hash.
+1. Save your work. Download the MSI above. Windows may show an unknown publisher because the installer has no trusted Authenticode signature. Compare its SHA-256 with the [release notes](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.8) before opening it. Do not run a file with a different hash.
 2. Open Studio, review the terms and go to **Products**. Install or update the Bridge for each app you use. Updating Studio alone does not replace an older Bridge. Leave Studio open until each Bridge shows the last day of its free beta.
 3. Restart the Adobe app and your AI client. Use a copy of a saved document. Open **Window → Extensions → Raqiban … Bridge**. In Photoshop use **Extensions (legacy)** with a document open. Start the panel if needed.
 4. Leave **Work automatically** off to review every edit. Turning it on also permits scripts unless you enable **Always ask before AI scripts** in Settings. Scripts can access your files. In your AI client, try *Read my open document through Raqiban and tell me its name. Don't edit it.*
@@ -31,9 +31,9 @@ The Bridges are in beta. Their free period starts at release, not at installatio
 
 ## বাংলা গাইড
 
-**[Windows ইনস্টলার ডাউনলোড করুন](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.7/Raqiban-Studio-1.9.7-x64.msi)**
+**[Windows ইনস্টলার ডাউনলোড করুন](https://github.com/raqiban/raqiban-studio/releases/download/v1.9.8/Raqiban-Studio-1.9.8-x64.msi)**
 
-১. কাজ সেভ করে রাখুন। Windows-এ প্রকাশকের নাম অজানা দেখাতে পারে। ইনস্টলারের SHA-256 [রিলিজ নোটের](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.7) সঙ্গে না মিললে ফাইলটি চালাবেন না।
+১. কাজ সেভ করে রাখুন। Windows-এ প্রকাশকের নাম অজানা দেখাতে পারে। ইনস্টলারের SHA-256 [রিলিজ নোটের](https://github.com/raqiban/raqiban-studio/releases/tag/v1.9.8) সঙ্গে না মিললে ফাইলটি চালাবেন না।
 
 ২. Studio-তে শর্তগুলো পড়ুন। **Products** থেকে প্রয়োজনীয় প্রতিটি Bridge ইনস্টল বা আপডেট করুন। শুধু Studio আপডেট করলে পুরোনো Bridge বদলায় না। ইন্টারনেট চালু রেখে **Products** পেজে প্রতিটি Bridge-এর ফ্রি বেটার শেষ তারিখ আসা পর্যন্ত অপেক্ষা করুন। কী লিখতে হবে না।
 
